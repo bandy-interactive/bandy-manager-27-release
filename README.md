@@ -1,6 +1,6 @@
 # Bandy Manager 27
 
-A management game for bandy: run a Russian club through the Superliga or the Высшая лига, with real clubs, players and calendars and a text match engine. For Mac and Windows, in English and Russian.
+A management game for bandy: run a Russian club through the Superliga or the Vysshaya Liga, with real clubs, players and calendars and a text match engine. For Mac and Windows, in English and Russian.
 
 [Русская версия ниже](#bandy-manager-27-по-русски)
 
